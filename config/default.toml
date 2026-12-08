@@ -1,0 +1,12 @@
+[server]
+host = "0.0.0.0"
+port = 8000
+
+[database]
+path = "poc/compliance.db"
+
+[cuad]
+extract_limit = 20
+
+[logging]
+level = "INFO"
